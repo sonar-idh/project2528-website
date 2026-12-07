@@ -13,30 +13,11 @@ function debounce(func, wait) {
   };
 }
 
-// Smooth scroll with offset for fixed nav
-document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-  anchor.addEventListener("click", function (e) {
-    e.preventDefault();
-    const target = document.querySelector(this.getAttribute("href"));
-    if (target) {
-      const navHeight = document.querySelector(".nav-bar").offsetHeight;
-      const targetPosition =
-        target.getBoundingClientRect().top +
-        window.pageYOffset -
-        navHeight -
-        20;
-
-      window.scrollTo({
-        top: targetPosition,
-        behavior: "smooth",
-      });
-
-      navLinksMenu.classList.remove("active");
-      hamburger.setAttribute(
-        "aria-expanded",
-        navLinksMenu.classList.contains("active")
-      ); 
-    }
+// Close the mobile menu after a menu link is clicked
+document.querySelectorAll(".nav-links a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navLinksMenu.classList.remove("active");
+    hamburger.setAttribute("aria-expanded", "false");
   });
 });
 
@@ -44,11 +25,11 @@ const sections = document.querySelectorAll("section[id]");
 const navLinks = document.querySelectorAll(".nav-links a");
 
 function highlightNavOnScroll() {
-   if (window.scrollY < 100) {
+  if (window.scrollY < 100) {
     navLinks.forEach((link) => link.classList.remove("active"));
     return;
   }
- 
+
   const scrollPosition = window.scrollY + 150;
 
   sections.forEach((section) => {
@@ -78,7 +59,7 @@ hamburger.addEventListener("click", () => {
   navLinksMenu.classList.toggle("active");
   hamburger.setAttribute(
     "aria-expanded",
-    navLinksMenu.classList.contains("active")
+    navLinksMenu.classList.contains("active"),
   );
 });
 
@@ -95,8 +76,16 @@ document.addEventListener("click", (e) => {
     navLinksMenu.classList.remove("active");
     hamburger.setAttribute(
       "aria-expanded",
-      navLinksMenu.classList.contains("active")
+      navLinksMenu.classList.contains("active"),
     );
   }
 });
 
+// Close the mobile menu with the Escape key
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && navLinksMenu.classList.contains("active")) {
+    navLinksMenu.classList.remove("active");
+    hamburger.setAttribute("aria-expanded", "false");
+    hamburger.focus();
+  }
+});

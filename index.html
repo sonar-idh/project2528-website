@@ -43,7 +43,7 @@
       <div class="nav-container">
         <div class="nav-logo">
           <a href="#top">
-            <img src="assets/SoNAR_auf-weiss.svg" alt="SoNAR Logo" />
+            <img src="assets/SoNAR_auf-weiss.svg" alt="SoNAR home" />
           </a>
         </div>
 
@@ -57,14 +57,14 @@
           <span class="hamburger-line"></span>
         </button>
 
-        <div class="nav-links">
+        <nav class="nav-links">
           <a href="#overview">Overview</a>
           <a href="#work-packages">Work Packages</a>
           <a href="#partners">Project Partners</a>
           <a href="#advisory-board">Advisory Board</a>
           <a href="#data-sources">Data Sources</a>
           <a href="#about">About</a>
-        </div>
+        </nav>
       </div>
     </header>
 
@@ -80,7 +80,7 @@
           <p class="project-dates">October 2025 – March 2028</p>
         </div>
         <div class="hero-graphic">
-          <img src="assets/SoNAR_Grafik.svg" alt="SoNAR Network Graphic" />
+          <img src="assets/SoNAR_Grafik.svg" alt="" />
         </div>
       </div>
     </div>
@@ -154,7 +154,7 @@
 
         <div class="partner">
           <div class="partner-header">
-            <h3>Humboldt-Universität zu Berlin</h3>
+            <h3 lang="de">Humboldt-Universität zu Berlin</h3>
             <img
               src="assets/HUBerlin.svg"
               alt="Humboldt-Universität zu Berlin Logo"
@@ -163,7 +163,7 @@
           </div>
           <p>
             The
-            <a href="https://www.ibi.hu-berlin.de" target="_blank"
+            <a href="https://www.ibi.hu-berlin.de" target="_blank" lang="de"
               >Institut für Bibliotheks- und Informationswissenschaft (IBI)</a
             >, known internationally as the Berlin School of Library and
             Information Science, derives its mission from the perpetual change
@@ -279,15 +279,15 @@
               <div class="member-name">Irina Dumitriu</div>
               <div class="member-role">Frontend Developer</div>
             </div>
-            <div class="team-member">
-              <div class="member-name">Dr. Anna Jehle</div>
+            <!-- <div class="team-member">
+              <div class="member-name"></div>
               <div class="member-role">Product Owner</div>
               <div class="member-link">
-                <a href="https://orcid.org/0009-0009-7785-0699" target="_blank"
-                  >ORCID</a
+                <a href="" target="_blank"
+                  ></a
                 >
               </div>
-            </div>
+            </div> -->
             <div class="team-member">
               <div class="member-name">Marcel Klotz</div>
               <div class="member-role">Research Software Engineer</div>
@@ -324,6 +324,19 @@
             <div class="team-member">
               <div class="member-name">René Wallor</div>
               <div class="member-role">Research Assistant</div>
+            </div>
+          </div>
+
+          <h4 class="former-members-heading">Former team members</h4>
+          <div class="team-members">
+            <div class="team-member">
+              <div class="member-name">Dr. Anna Jehle</div>
+              <div class="member-role">Product Owner until October 2026</div>
+              <div class="member-link">
+                <a href="https://orcid.org/0009-0009-7785-0699" target="_blank"
+                  >ORCID</a
+                >
+              </div>
             </div>
           </div>
         </div>
@@ -367,13 +380,13 @@
         <div class="data-sources-list">
           <div class="data-source">
             <div class="data-source-header">
-              <h4>
+              <h3>
                 <a
                   href="https://www.dnb.de/EN/Professionell/Standardisierung/GND/gnd_node.html"
                   target="_blank"
                   >Integrated Authority File</a
                 >
-              </h4>
+              </h3>
               <img
                 src="assets/GND_RGB_Wabe.png"
                 alt="GND Logo"
@@ -388,13 +401,13 @@
 
           <div class="data-source">
             <div class="data-source-header">
-              <h4>
+              <h3>
                 <a
                   href="http://kalliope-verbund.info/en/index.html"
                   target="_blank"
                   >Kalliope Union Catalog</a
                 >
-              </h4>
+              </h3>
               <img
                 src="assets/Kalliope.png"
                 alt="Kalliope Logo"
@@ -409,13 +422,32 @@
 
           <div class="data-source">
             <div class="data-source-header">
-              <h4>
+              <h3>
+                <a href="https://opac.k10plus.de/" target="_blank"
+                  >K10plus Verbundkatalog</a
+                >
+              </h3>
+              <img
+                src="assets/k10plus.png"
+                alt="K10plus Logo"
+                class="data-source-logo"
+              />
+            </div>
+            <p>
+              Catalog records from libraries of universities, colleges, and
+              research institutions in the GBV and BSZ library consortia
+            </p>
+          </div>
+
+          <div class="data-source">
+            <div class="data-source-header">
+              <h3>
                 <a
                   href="https://katalog.dnb.de/DE/home.html?v=plist"
                   target="_blank"
                   >German National Library Catalog</a
                 >
-              </h4>
+              </h3>
               <img
                 src="assets/DNB.svg"
                 alt="DNB Logo"
@@ -429,11 +461,11 @@
 
           <div class="data-source">
             <div class="data-source-header">
-              <h4>
+              <h3>
                 <a href="https://zdb-katalog.de/index.xhtml" target="_blank"
                   >Union Catalogue of Serials</a
                 >
-              </h4>
+              </h3>
               <img
                 src="assets/ZDB-Logo_magenta.png"
                 alt="ZDB Logo"
@@ -448,11 +480,11 @@
 
           <div class="data-source">
             <div class="data-source-header">
-              <h4>
+              <h3>
                 <a href="https://www.museum-digital.de/" target="_blank"
                   >museum-digital</a
                 >
-              </h4>
+              </h3>
               <img
                 src="assets/logo-md-deutschlandweit.svg"
                 alt="Museum Digital Logo"
@@ -481,11 +513,11 @@
 
           <div class="data-source">
             <div class="data-source-header">
-              <h4>
+              <h3>
                 <a href="https://snaccooperative.org/" target="_blank"
                   >Social Networks and Archival Context
                 </a>
-              </h4>
+              </h3>
               <img
                 src="assets/SNAC_Logo.svg"
                 alt="SNAC Logo"
@@ -505,7 +537,9 @@
         <h2>About</h2>
         <div class="project-info-grid">
           <div class="info-block">
-            <h4><i class="fa-brands fa-github"></i> GitHub</h4>
+            <h3>
+              <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+            </h3>
             <p>
               <a href="https://github.com/sonar-idh" target="_blank"
                 >Project Repository</a
@@ -518,7 +552,9 @@
             </p>
           </div>
           <div class="info-block">
-            <h4><i class="fa-solid fa-envelope"></i> Contact</h4>
+            <h3>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact
+            </h3>
             <p>
               E-mail:<br />
               <a href="mailto:sonar@sbb.spk-berlin.de"
@@ -536,32 +572,32 @@
           </p>
         </div>
       </section>
-
-      <footer class="footer">
-        <div class="footer-content">
-          <div class="footer-funding">
-            <p>
-              SoNAR is funded by the Deutsche Forschungsgemeinschaft<br />
-              (DFG, German Research Foundation – 558129968)
-            </p>
-            <img src="assets/DFG_Logo.svg" alt="DFG Logo" class="footer-logo" />
-          </div>
-          <div class="footer-legal">
-            <a
-              href="https://staatsbibliothek-berlin.de/en/extras/allgemeines/imprint"
-              target="_blank"
-              >Imprint</a
-            >
-            ·
-            <a
-              href="https://staatsbibliothek-berlin.de/en/extras/allgemeines/imprint/privacy-policy"
-              target="_blank"
-              >Privacy Policy</a
-            >
-          </div>
-        </div>
-      </footer>
     </main>
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-funding">
+          <p>
+            SoNAR is funded by the Deutsche Forschungsgemeinschaft<br />
+            (DFG, German Research Foundation – 558129968)
+          </p>
+          <img src="assets/DFG_Logo.svg" alt="DFG Logo" class="footer-logo" />
+        </div>
+        <div class="footer-legal">
+          <a
+            href="https://staatsbibliothek-berlin.de/en/extras/allgemeines/imprint"
+            target="_blank"
+            >Imprint</a
+          >
+          ·
+          <a
+            href="https://staatsbibliothek-berlin.de/en/extras/allgemeines/imprint/privacy-policy"
+            target="_blank"
+            >Privacy Policy</a
+          >
+        </div>
+      </div>
+    </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
